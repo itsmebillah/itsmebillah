@@ -1,9 +1,50 @@
-# Hi, I'm Md. Masum Billah 👋
+# Md. Masum Billah
 
-Data Analyst | Automation Developer | Business Intelligence Specialist
+**Data Analyst | Automation Developer | Business Intelligence Specialist**
 
-🌐 Portfolio: https://itsmebillah.github.io/
+I build practical analytics systems, business dashboards, and workflow automations that turn operational data into clear decisions. My work spans Power BI and SQL reporting, Google Workspace automation, and full-stack tools for finance and business operations.
 
-💼 LinkedIn: https://linkedin.com/in/itsmebillah
+[Portfolio](https://itsmebillah.github.io/) · [LinkedIn](https://www.linkedin.com/in/itsmebillah/) · [Email](mailto:itsmbillah@gmail.com) · [Repositories](https://github.com/itsmebillah?tab=repositories)
 
-📧 Email: itsmbillah@gmail.com
+## Focus
+
+- Business intelligence, KPI reporting, and interactive dashboards
+- Data preparation, analysis, and workflow design
+- Google Apps Script and spreadsheet-based automation
+- TypeScript and JavaScript applications for operational teams
+- Reproducible reporting systems with clear documentation
+
+## Technology
+
+![Power BI](https://img.shields.io/badge/Power%20BI-Reporting-F2C811?style=flat-square&logo=powerbi&logoColor=111111)
+![SQL](https://img.shields.io/badge/SQL-Analytics-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Data-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-Applications-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Apps%20Script-Automation-4285F4?style=flat-square&logo=googleappsscript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-Web%20Apps-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Data%20Platform-3FCF8E?style=flat-square&logo=supabase&logoColor=111111)
+
+## Featured Projects
+
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [Company Hub](https://github.com/itsmebillah/company-hub) | Role-aware workforce operations, attendance, employee self-service, and platform governance | Next.js, TypeScript, Supabase |
+| [Sales Dashboard](https://github.com/itsmebillah/Sales-Dashboard) | Browser-based sales intelligence with KPI exploration, validation tests, and performance benchmarks | React, TypeScript, Vite |
+| [Wealth OS](https://github.com/itsmebillah/Wealth-OS) | Personal-finance workflows covering accounts, transactions, budgets, goals, and reporting | Next.js, TypeScript, Supabase |
+| [InsightFlow AI](https://github.com/itsmebillah/InsightFlowAi) | Deterministic in-browser spreadsheet analysis and chart generation | React, TypeScript, SheetJS, Recharts |
+| [Email Reply Automation](https://github.com/itsmebillah/AI-Email-Marketing-Reply-Automation-System) | Gmail and Google Sheets workflow automation with safe, repeatable setup | Google Apps Script |
+| [Keu Ekjon](https://github.com/itsmebillah/keu-ekjon) | Anonymous messaging experience with a responsive progressive web interface | React, TypeScript, Supabase |
+
+## Portfolio
+
+The full project gallery, professional background, and contact information are available at [itsmebillah.github.io](https://itsmebillah.github.io/). Each featured repository includes verified setup instructions, an honest project-status assessment, and links to related work.
+
+## Contact
+
+- Email: [itsmbillah@gmail.com](mailto:itsmbillah@gmail.com)
+- LinkedIn: [linkedin.com/in/itsmebillah](https://www.linkedin.com/in/itsmebillah/)
+- Portfolio: [itsmebillah.github.io](https://itsmebillah.github.io/)
+
+---
+
+[Portfolio](https://itsmebillah.github.io/) · [GitHub Profile](https://github.com/itsmebillah) · [Email](mailto:itsmbillah@gmail.com) · [Featured Projects](#featured-projects) · [All Repositories](https://github.com/itsmebillah?tab=repositories)
