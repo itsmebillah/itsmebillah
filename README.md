@@ -1,8 +1,12 @@
+![Md. Masum Billah - Data Analyst, Automation Developer, and Business Intelligence Specialist](assets/banner/md-masum-billah-profile-banner.png)
+
 # Md. Masum Billah
 
 **Data Analyst | Automation Developer | Business Intelligence Specialist**
 
 I build practical analytics systems, business dashboards, and workflow automations that turn operational data into clear decisions. My work spans Power BI and SQL reporting, Google Workspace automation, and full-stack tools for finance and business operations.
+
+Based in Dhaka, Bangladesh. Open to data analytics, business intelligence, and automation roles and client projects.
 
 [Portfolio](https://itsmebillah.github.io/) · [LinkedIn](https://www.linkedin.com/in/itsmebillah/) · [Email](mailto:itsmbillah@gmail.com) · [Repositories](https://github.com/itsmebillah?tab=repositories)
 
