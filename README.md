@@ -1,8 +1,10 @@
 ![Md. Masum Billah - Data Analyst, Automation Developer, and Business Intelligence Specialist](assets/banner/md-masum-billah-profile-banner.png)
 
-# Md. Masum Billah
+<h1 align="center">Hi 👋, I'm Masum Billah</h1>
 
-**Data Analyst | Automation Developer | Business Intelligence Specialist**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=24&amp;duration=3200&amp;pause=900&amp;color=22C55E&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=800&amp;height=45&amp;lines=Data+Analyst+%E2%96%8D;Automation+Developer+%E2%96%8D;Business+Intelligence+Builder+%E2%96%8D;Google+Apps+Script+Developer+%E2%96%8D;Excel+%26+Google+Sheets+Automation+%E2%96%8D;SQL+%26+Power+BI+Developer+%E2%96%8D;Building+Smart+Business+Systems+%E2%96%8D;Turning+Data+Into+Insights+%26+Automation+%E2%96%8D" alt="Professional roles: Data Analyst, Automation Developer, and Business Intelligence Builder" />
+</p>
 
 I build practical analytics systems, business dashboards, and workflow automations that turn operational data into clear decisions. My work spans Power BI and SQL reporting, Google Workspace automation, and full-stack tools for finance and business operations.
 
