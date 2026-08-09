@@ -55,6 +55,7 @@ I focus on systems that people can actually operate: governed KPI dashboards, re
     <td width="33%" valign="top" align="center">
       <strong>DATA & BI</strong><br>
       <sub>Data&nbsp;models&nbsp;·&nbsp;dashboards&nbsp;·&nbsp;reporting</sub><br><br>
+      <img src="assets/layout/column-spacer.svg" width="180" height="1" alt=""><br>
       <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"><br>
       <img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"><br>
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI">
@@ -63,6 +64,7 @@ I focus on systems that people can actually operate: governed KPI dashboards, re
     <td width="33%" valign="top" align="center">
       <strong>AUTOMATION</strong><br>
       <sub>Workflows&nbsp;·&nbsp;integrations&nbsp;·&nbsp;reporting&nbsp;APIs</sub><br><br>
+      <img src="assets/layout/column-spacer.svg" width="180" height="1" alt=""><br>
       <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets"><br>
       <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script"><br>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript">
@@ -71,6 +73,7 @@ I focus on systems that people can actually operate: governed KPI dashboards, re
     <td width="33%" valign="top" align="center">
       <strong>APPLICATIONS</strong><br>
       <sub>Web&nbsp;apps&nbsp;·&nbsp;databases&nbsp;·&nbsp;secure&nbsp;systems</sub><br><br>
+      <img src="assets/layout/column-spacer.svg" width="180" height="1" alt=""><br>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"><br>
       <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"><br>
       <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111827" alt="Supabase">
