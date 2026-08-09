@@ -10,8 +10,7 @@
   <a href="#about">About</a> ·
   <a href="#what-i-build">What I Build</a> ·
   <a href="#core-technology">Technology</a> ·
-  <a href="#selected-work">Selected Work</a> ·
-  <a href="#connect">Connect</a>
+  <a href="#selected-work">Selected Work</a>
 </p>
 
 ## About
@@ -93,13 +92,6 @@ I focus on systems that people can actually operate: governed KPI dashboards, re
 ## Current Direction
 
 Improving the reliability and scale of business systems through stronger data engineering foundations, advanced analytics, and carefully governed AI-assisted automation.
-
-## Connect
-
-- **Portfolio:** [itsmebillah.github.io](https://itsmebillah.github.io/)
-- **LinkedIn:** [linkedin.com/in/itsmebillah](https://www.linkedin.com/in/itsmebillah/)
-- **Email:** [itsmbillah@gmail.com](mailto:itsmbillah@gmail.com)
-- **Repositories:** [github.com/itsmebillah?tab=repositories](https://github.com/itsmebillah?tab=repositories)
 
 ---
 
