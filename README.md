@@ -25,7 +25,7 @@ I focus on systems that people can actually operate: governed KPI dashboards, re
 
 ## What I Build
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>📊 Data & Business Intelligence</h3>
@@ -50,25 +50,25 @@ I focus on systems that people can actually operate: governed KPI dashboards, re
 
 ## Core Technology
 
-<table>
+<table width="100%">
   <tr>
     <td width="33%" valign="top" align="center">
       <strong>DATA & BI</strong><br><br>
-      <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
+      <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"><br>
       <img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"><br>
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI">
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
     </td>
     <td width="33%" valign="top" align="center">
       <strong>AUTOMATION</strong><br><br>
-      <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets">
+      <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets"><br>
       <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script"><br>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript">
       <img src="https://img.shields.io/badge/APIs-0F766E?style=flat-square" alt="APIs">
     </td>
     <td width="33%" valign="top" align="center">
       <strong>APPLICATIONS</strong><br><br>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"><br>
       <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"><br>
       <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111827" alt="Supabase">
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
