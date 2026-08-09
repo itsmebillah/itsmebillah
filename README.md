@@ -10,88 +10,83 @@
   <a href="#about">About</a> ·
   <a href="#what-i-build">What I Build</a> ·
   <a href="#core-technology">Technology</a> ·
-  <a href="#featured-projects">Projects</a> ·
+  <a href="#selected-work">Selected Work</a> ·
   <a href="#connect">Connect</a>
 </p>
 
 ## About
 
-I build systems that turn operational data and repetitive business processes into useful insights, reliable reporting, and practical automation. My work combines **Power BI, SQL, Excel, Google Sheets, and Google Apps Script** with **Python, JavaScript, TypeScript, Next.js, and Supabase** when a workflow needs a custom application.
+I turn operational data and repetitive business processes into **clear reporting, dependable automation, and practical business systems**. My work sits at the intersection of data analytics, business intelligence, Google Workspace automation, and application development.
 
-Based in Dhaka, Bangladesh. Open to data analytics, business intelligence, automation, and business-systems roles or client projects.
+I focus on systems that people can actually operate: governed KPI dashboards, reporting workflows, internal tools, finance and workforce applications, and human-reviewed AI assistance.
 
-**[Portfolio](https://itsmebillah.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/itsmebillah/)** · **[Email](mailto:itsmbillah@gmail.com)** · **[GitHub](https://github.com/itsmebillah)**
+**Focus:** Data Analytics · Business Intelligence · MIS & Reporting · Workflow Automation · Data-Driven Applications
+
+[Portfolio](https://itsmebillah.github.io/) · [LinkedIn](https://www.linkedin.com/in/itsmebillah/) · [Email](mailto:itsmbillah@gmail.com)
 
 ## What I Build
 
-### 📊 Data Analytics & Business Intelligence
+> **📊 Data & Business Intelligence**
+>
+> Dashboards, KPI models, data-quality workflows, and decision-support systems for sales, finance, and operations.
 
-Dashboards, KPI reporting, governed metrics, data-quality workflows, and decision-support systems for sales, finance, and operations.
+> **⚙️ Automation & Reporting**
+>
+> Google Sheets, Apps Script, Excel, email, reminder, and reporting workflows that reduce repetitive operational work.
 
-### ⚡ Business Automation
+> **💻 Business & Data Applications**
+>
+> Role-aware tools for workforce operations, financial tracking, sales planning, administration, and process governance.
 
-Excel, Google Sheets, Apps Script, reporting, reminder, email, and operational workflows that reduce repetitive manual work.
-
-### 🤖 AI-Assisted Workflows
-
-Reviewable AI integrations for reply analysis, content support, and workflow assistance, with human control around consequential actions.
-
-### 🛠️ Business Systems & Internal Tools
-
-Role-aware applications for workforce operations, financial tracking, sales planning, reporting, catalog administration, and process governance.
+> **🤖 AI-Assisted Workflows**
+>
+> Reviewable AI integrations for classification, analysis, and workflow support, with people retaining control of consequential actions.
 
 ## Core Technology
 
-**Data & analytics:** Excel · SQL · Power BI · Python
+| Area | Tools and practices |
+|---|---|
+| **Data & analytics** | Excel · SQL · Power BI · Python · Google Sheets |
+| **Automation** | Google Apps Script · JavaScript · APIs · workflow design |
+| **Applications** | TypeScript · React · Next.js · Supabase · PostgreSQL |
+| **Systems** | KPI design · data quality · business rules · process automation · human-reviewed AI |
 
-**Automation:** Google Sheets · Google Apps Script · JavaScript · workflow design
+## Selected Work
 
-**Applications:** TypeScript · React · Next.js · Supabase · PostgreSQL
+### Business systems
 
-**Systems:** KPI design · data quality · business rules · process automation · human-reviewed AI workflows
+| Project | What it demonstrates |
+|---|---|
+| **[Company Hub](https://github.com/itsmebillah/company-hub)** · [Live](https://company-hub-zeta.vercel.app) | Role-aware workforce operations, attendance, employee self-service, administration, and platform governance. `Next.js` `TypeScript` `Supabase` |
+| **[Wealth OS](https://github.com/itsmebillah/Wealth-OS)** · [Live](https://wealth-os-sooty-six.vercel.app) | Personal wealth intelligence with canonical financial data, auditable calculations, goals, and portfolio reporting. `JavaScript` `PostgreSQL` `Supabase` |
 
-## Featured Projects
+### Analytics & automation
 
-### [Company Hub](https://github.com/itsmebillah/company-hub)
+| Project | What it demonstrates |
+|---|---|
+| **[Sales Intelligence Platform](https://github.com/itsmebillah/Sales-Dashboard)** · [Live](https://script.google.com/macros/s/AKfycbyy8kfJEm2wW0RCIEWO79n5sywY_4R0VbneQLRJBXaW1AHr12XJQeqdsT8oIC2q2jiJ/exec) | Governed sales analytics from heterogeneous Sheets data to a tested executive dashboard and certified KPI layer. `Apps Script` `Next.js` `TypeScript` |
+| **[Sales Report Reminder](https://github.com/itsmebillah/Sales_Report_Reminder)** · [Live](https://script.google.com/macros/s/AKfycbz_-_g2RfaJuJ_yNZ1z47Zj5YuGcuXYoWCAtlGJU4fBFB_D2kksI3NHHBPhU7FW8MI4/exec) | Sales reporting, attendance synchronization, message queues, and notification delivery coordinated through Google Sheets. `Apps Script` `Google Sheets` `JavaScript` |
 
-Role-aware workforce operations covering attendance, employee self-service, administration, and platform governance.<br>
-`Next.js` · `TypeScript` · `Supabase` · [Live application](https://company-hub-zeta.vercel.app)
+### Data tools & AI workflows
 
-### [Sales Intelligence Platform](https://github.com/itsmebillah/Sales-Dashboard)
+| Project | What it demonstrates |
+|---|---|
+| **[InsightFlow AI](https://github.com/itsmebillah/InsightFlowAi)** | Private-by-design browser spreadsheet analysis with field detection, interactive business views, and report exports. `TypeScript` `SheetJS` `Recharts` |
+| **[AI Email Reply Automation](https://github.com/itsmebillah/AI-Email-Marketing-Reply-Automation-System)** | Gmail outreach, follow-ups, and AI-assisted reply classification with repeatable setup and human review. `Apps Script` `Gmail` `Google Sheets` `Groq` |
 
-Governed sales analytics from heterogeneous Google Sheets data to a secure executive dashboard, with KPI definitions, tests, and performance benchmarks.<br>
-`Google Apps Script` · `Next.js` · `TypeScript` · [Live dashboard](https://sales-dashboard-beta-jade.vercel.app)
+## Current Direction
 
-### [Wealth OS](https://github.com/itsmebillah/Wealth-OS)
-
-Personal wealth intelligence built on canonical financial data, auditable calculations, account workflows, goals, and portfolio reporting.<br>
-`JavaScript` · `Supabase` · `PostgreSQL` · [Live application](https://wealth-os-sooty-six.vercel.app)
-
-### [InsightFlow AI](https://github.com/itsmebillah/InsightFlowAi)
-
-Private-by-design browser spreadsheet analysis with automatic field detection, interactive business views, and exportable reports.<br>
-`TypeScript` · `SheetJS` · `Recharts`
-
-### [AI Email Reply Automation](https://github.com/itsmebillah/AI-Email-Marketing-Reply-Automation-System)
-
-Spreadsheet-driven Gmail outreach, follow-up, and AI-assisted reply classification with safe repeatable setup and human review.<br>
-`Google Apps Script` · `Gmail` · `Google Sheets` · `Groq`
-
-### [Sales Report Reminder](https://github.com/itsmebillah/Sales_Report_Reminder)
-
-Sales reporting, attendance synchronization, message queues, and notification delivery coordinated through Google Sheets.<br>
-`Google Apps Script` · `Google Sheets` · `Node.js` · `WhatsApp`
-
-## Currently Learning
-
-Advanced analytics, AI-assisted automation, and data-engineering foundations that improve the reliability and scale of business systems.
+Improving the reliability and scale of business systems through stronger data engineering foundations, advanced analytics, and carefully governed AI-assisted automation.
 
 ## Connect
 
-- Portfolio: [itsmebillah.github.io](https://itsmebillah.github.io/)
-- LinkedIn: [linkedin.com/in/itsmebillah](https://www.linkedin.com/in/itsmebillah/)
-- Email: [itsmbillah@gmail.com](mailto:itsmbillah@gmail.com)
+- **Portfolio:** [itsmebillah.github.io](https://itsmebillah.github.io/)
+- **LinkedIn:** [linkedin.com/in/itsmebillah](https://www.linkedin.com/in/itsmebillah/)
+- **Email:** [itsmbillah@gmail.com](mailto:itsmbillah@gmail.com)
+- **Repositories:** [github.com/itsmebillah?tab=repositories](https://github.com/itsmebillah?tab=repositories)
 
 ---
 
-[Portfolio](https://itsmebillah.github.io/) · [GitHub](https://github.com/itsmebillah) · [LinkedIn](https://www.linkedin.com/in/itsmebillah/) · [Email](mailto:itsmbillah@gmail.com) · [All Repositories](https://github.com/itsmebillah?tab=repositories)
+<p align="center">
+  Data analytics · business intelligence · automation · practical data systems
+</p>
