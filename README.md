@@ -26,53 +26,69 @@ I focus on systems that people can actually operate: governed KPI dashboards, re
 
 ## What I Build
 
-> **📊 Data & Business Intelligence**
->
-> Dashboards, KPI models, data-quality workflows, and decision-support systems for sales, finance, and operations.
-
-> **⚙️ Automation & Reporting**
->
-> Google Sheets, Apps Script, Excel, email, reminder, and reporting workflows that reduce repetitive operational work.
-
-> **💻 Business & Data Applications**
->
-> Role-aware tools for workforce operations, financial tracking, sales planning, administration, and process governance.
-
-> **🤖 AI-Assisted Workflows**
->
-> Reviewable AI integrations for classification, analysis, and workflow support, with people retaining control of consequential actions.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Data & Business Intelligence</h3>
+      Dashboards, KPI models, data-quality workflows, and decision-support systems for sales, finance, and operations.
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Automation & Reporting</h3>
+      Google Sheets, Apps Script, Excel, email, reminder, and reporting workflows that reduce repetitive operational work.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 Business & Data Applications</h3>
+      Role-aware tools for workforce operations, financial tracking, sales planning, administration, and process governance.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI-Assisted Workflows</h3>
+      Reviewable AI integrations for classification and workflow support, with people retaining control of consequential actions.
+    </td>
+  </tr>
+</table>
 
 ## Core Technology
 
-| Area | Tools and practices |
-|---|---|
-| **Data & analytics** | Excel · SQL · Power BI · Python · Google Sheets |
-| **Automation** | Google Apps Script · JavaScript · APIs · workflow design |
-| **Applications** | TypeScript · React · Next.js · Supabase · PostgreSQL |
-| **Systems** | KPI design · data quality · business rules · process automation · human-reviewed AI |
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <strong>DATA & BI</strong><br><br>
+      <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
+      <img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"><br>
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+    </td>
+    <td width="33%" valign="top" align="center">
+      <strong>AUTOMATION</strong><br><br>
+      <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets">
+      <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script"><br>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript">
+      <img src="https://img.shields.io/badge/APIs-0F766E?style=flat-square" alt="APIs">
+    </td>
+    <td width="33%" valign="top" align="center">
+      <strong>APPLICATIONS</strong><br><br>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"><br>
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111827" alt="Supabase">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+    </td>
+  </tr>
+</table>
+
+**Systems practice:** KPI design · data quality · business rules · process automation · human-reviewed AI
 
 ## Selected Work
 
-### Business systems
-
-| Project | What it demonstrates |
-|---|---|
-| **[Company Hub](https://github.com/itsmebillah/company-hub)** · [Live](https://company-hub-zeta.vercel.app) | Role-aware workforce operations, attendance, employee self-service, administration, and platform governance. `Next.js` `TypeScript` `Supabase` |
-| **[Wealth OS](https://github.com/itsmebillah/Wealth-OS)** · [Live](https://wealth-os-sooty-six.vercel.app) | Personal wealth intelligence with canonical financial data, auditable calculations, goals, and portfolio reporting. `JavaScript` `PostgreSQL` `Supabase` |
-
-### Analytics & automation
-
-| Project | What it demonstrates |
-|---|---|
-| **[Sales Intelligence Platform](https://github.com/itsmebillah/Sales-Dashboard)** · [Live](https://script.google.com/macros/s/AKfycbyy8kfJEm2wW0RCIEWO79n5sywY_4R0VbneQLRJBXaW1AHr12XJQeqdsT8oIC2q2jiJ/exec) | Governed sales analytics from heterogeneous Sheets data to a tested executive dashboard and certified KPI layer. `Apps Script` `Next.js` `TypeScript` |
-| **[Sales Report Reminder](https://github.com/itsmebillah/Sales_Report_Reminder)** · [Live](https://script.google.com/macros/s/AKfycbz_-_g2RfaJuJ_yNZ1z47Zj5YuGcuXYoWCAtlGJU4fBFB_D2kksI3NHHBPhU7FW8MI4/exec) | Sales reporting, attendance synchronization, message queues, and notification delivery coordinated through Google Sheets. `Apps Script` `Google Sheets` `JavaScript` |
-
-### Data tools & AI workflows
-
-| Project | What it demonstrates |
-|---|---|
-| **[InsightFlow AI](https://github.com/itsmebillah/InsightFlowAi)** | Private-by-design browser spreadsheet analysis with field detection, interactive business views, and report exports. `TypeScript` `SheetJS` `Recharts` |
-| **[AI Email Reply Automation](https://github.com/itsmebillah/AI-Email-Marketing-Reply-Automation-System)** | Gmail outreach, follow-ups, and AI-assisted reply classification with repeatable setup and human review. `Apps Script` `Gmail` `Google Sheets` `Groq` |
+| Project | What it demonstrates | Explore |
+|---|---|:---:|
+| [![Company Hub](https://img.shields.io/badge/Company_Hub-059669?style=for-the-badge)](https://github.com/itsmebillah/company-hub) | Role-aware workforce operations, attendance, self-service, administration, and governance.<br>`Next.js` `TypeScript` `Supabase` | **[Live ↗](https://company-hub-zeta.vercel.app)** |
+| [![Sales Intelligence](https://img.shields.io/badge/Sales_Intelligence-2563EB?style=for-the-badge)](https://github.com/itsmebillah/Sales-Dashboard) | Governed sales analytics from heterogeneous Sheets data to a tested dashboard and certified KPI layer.<br>`Apps Script` `Next.js` `TypeScript` | **[Live ↗](https://script.google.com/macros/s/AKfycbyy8kfJEm2wW0RCIEWO79n5sywY_4R0VbneQLRJBXaW1AHr12XJQeqdsT8oIC2q2jiJ/exec)** |
+| [![Wealth OS](https://img.shields.io/badge/Wealth_OS-D97706?style=for-the-badge)](https://github.com/itsmebillah/Wealth-OS) | Personal wealth intelligence with canonical financial data, auditable calculations, goals, and portfolio reporting.<br>`JavaScript` `PostgreSQL` `Supabase` | **[Live ↗](https://wealth-os-sooty-six.vercel.app)** |
+| [![InsightFlow AI](https://img.shields.io/badge/InsightFlow_AI-7C3AED?style=for-the-badge)](https://github.com/itsmebillah/InsightFlowAi) | Private-by-design spreadsheet analysis with field detection, interactive business views, and report exports.<br>`TypeScript` `SheetJS` `Recharts` | **[Code ↗](https://github.com/itsmebillah/InsightFlowAi)** |
+| [![AI Email Automation](https://img.shields.io/badge/AI_Email_Automation-DB2777?style=for-the-badge)](https://github.com/itsmebillah/AI-Email-Marketing-Reply-Automation-System) | Gmail outreach, follow-ups, and AI-assisted reply classification with repeatable setup and human review.<br>`Apps Script` `Gmail` `Groq` | **[Code ↗](https://github.com/itsmebillah/AI-Email-Marketing-Reply-Automation-System)** |
+| [![Sales Report Reminder](https://img.shields.io/badge/Sales_Report_Reminder-0891B2?style=for-the-badge)](https://github.com/itsmebillah/Sales_Report_Reminder) | Reporting, attendance synchronization, message queues, and notifications coordinated through Google Sheets.<br>`Apps Script` `Google Sheets` `JavaScript` | **[Live ↗](https://script.google.com/macros/s/AKfycbz_-_g2RfaJuJ_yNZ1z47Zj5YuGcuXYoWCAtlGJU4fBFB_D2kksI3NHHBPhU7FW8MI4/exec)** |
 
 ## Current Direction
 
