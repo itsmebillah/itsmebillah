@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Masum Billah</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=24&amp;duration=3200&amp;pause=900&amp;color=22C55E&amp;background=0D1117&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=800&amp;height=45&amp;lines=Data+Analyst+%E2%96%8D;Automation+Developer+%E2%96%8D;Business+Intelligence+Builder+%E2%96%8D;Google+Apps+Script+Developer+%E2%96%8D;Excel+%26+Google+Sheets+Automation+%E2%96%8D;SQL+%26+Power+BI+Developer+%E2%96%8D;Building+Smart+Business+Systems+%E2%96%8D;Turning+Data+Into+Insights+%26+Automation+%E2%96%8D" alt="Professional roles: Data Analyst, Automation Developer, and Business Intelligence Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3200&pause=900&color=22C55E&background=0D1117&center=true&vCenter=true&repeat=true&width=800&height=45&lines=Data+Analyst+%E2%96%8D;Automation+Developer+%E2%96%8D;Business+Intelligence+Builder+%E2%96%8D;Google+Apps+Script+Developer+%E2%96%8D;Excel+%26+Google+Sheets+Automation+%E2%96%8D;SQL+%26+Power+BI+Developer+%E2%96%8D;Building+Smart+Business+Systems+%E2%96%8D;Turning+Data+Into+Insights+%26+Automation+%E2%96%8D" alt="Professional roles: Data Analyst, Automation Developer, and Business Intelligence Builder" />
 </p>
 
 <p align="center">
@@ -13,11 +13,18 @@
   <a href="#selected-work">Selected Work</a>
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=itsmebillah&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats for itsmebillah" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmebillah&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+</p>
+
 ## About
 
 I turn operational data and repetitive business processes into **clear reporting, dependable automation, and practical business systems**. My work sits at the intersection of data analytics, business intelligence, Google Workspace automation, and application development.
 
 I focus on systems that people can actually operate: governed KPI dashboards, reporting workflows, internal tools, finance and workforce applications, and human-reviewed AI assistance.
+
+**Currently:** MIS Executive at P.T. Consumer Products · Dhaka, Bangladesh
 
 **Focus:** Data Analytics · Business Intelligence · MIS & Reporting · Workflow Automation · Data-Driven Applications
 
@@ -75,7 +82,7 @@ I focus on systems that people can actually operate: governed KPI dashboards, re
       <sub>Web&nbsp;apps&nbsp;·&nbsp;databases&nbsp;·&nbsp;secure&nbsp;systems</sub><br><br>
 <img src="assets/layout/column-spacer.svg" width="240" height="1" alt=""><br>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"><br>
-      <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"><br>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"><br>
       <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111827" alt="Supabase">
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
     </td>
@@ -94,6 +101,7 @@ I focus on systems that people can actually operate: governed KPI dashboards, re
 | [![InsightFlow AI](https://img.shields.io/badge/InsightFlow_AI-7C3AED?style=for-the-badge)](https://github.com/itsmebillah/InsightFlowAi) | Private-by-design spreadsheet analysis with field detection, interactive business views, and report exports.<br>`TypeScript` `SheetJS` `Recharts` | **[Code ↗](https://github.com/itsmebillah/InsightFlowAi)** |
 | [![AI Email Automation](https://img.shields.io/badge/AI_Email_Automation-DB2777?style=for-the-badge)](https://github.com/itsmebillah/AI-Email-Marketing-Reply-Automation-System) | Gmail outreach, follow-ups, and AI-assisted reply classification with repeatable setup and human review.<br>`Apps Script` `Gmail` `Groq` | **[Code ↗](https://github.com/itsmebillah/AI-Email-Marketing-Reply-Automation-System)** |
 | [![Sales Report Reminder](https://img.shields.io/badge/Sales_Report_Reminder-0891B2?style=for-the-badge)](https://github.com/itsmebillah/Sales_Report_Reminder) | Reporting, attendance synchronization, message queues, and notifications coordinated through Google Sheets.<br>`Apps Script` `Google Sheets` `JavaScript` | **[Live ↗](https://script.google.com/macros/s/AKfycbz_-_g2RfaJuJ_yNZ1z47Zj5YuGcuXYoWCAtlGJU4fBFB_D2kksI3NHHBPhU7FW8MI4/exec)** |
+| [![Reyon Online](https://img.shields.io/badge/Reyon_Online-0EA5E9?style=for-the-badge)](https://github.com/itsmebillah/Reyon-Online) | Premium beauty retail storefront and governed business operations foundation.<br>`Next.js` `Supabase` `TypeScript` | **[Code ↗](https://github.com/itsmebillah/Reyon-Online)** |
 
 ## Current Direction
 
