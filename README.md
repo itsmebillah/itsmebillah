@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Md.%20Masum%20Billah&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Automation%20Developer%20%7C%20BI%20Specialist&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:052E22,100:064E3B&height=220&section=header&text=Md.%20Masum%20Billah&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Automation%20Developer%20%7C%20BI%20Specialist&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=2ECC71&center=true&vCenter=true&width=720&lines=Turning+messy+data+into+clear+decisions;Excel+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Automation;Building+tools+that+save+hours+every+week" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=00E676&background=00000000&center=true&vCenter=true&width=720&lines=Turning+messy+data+into+clear+decisions;Excel+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Automation;Building+tools+that+save+hours+every+week" alt="Typing SVG" /></a>
 
 <p>
   <a href="https://www.linkedin.com/in/itsmebillah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.facebook.com/itsmebillah"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
   <a href="https://itsmebillah.github.io/bangla/"><img src="https://img.shields.io/badge/Blog-000000?style=for-the-badge&logo=github&logoColor=white" alt="Blog"/></a>
-  <img src="https://komarev.com/ghpvc/?username=itsmebillah&label=Profile%20views&color=2ecc71&style=for-the-badge" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=itsmebillah&label=Profile%20views&color=00e676&style=for-the-badge" alt="Profile views"/>
 </p>
 
 </div>
@@ -43,7 +43,7 @@ Data Analyst and Automation Developer from Dhaka, Bangladesh. I turn messy opera
 
 </div>
 
-## Contribution snake
+## 🐍 Contribution snake
 
 <div align="center">
 
@@ -55,4 +55,4 @@ Data Analyst and Automation Developer from Dhaka, Bangladesh. I turn messy opera
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:052E22,100:020617&height=120&section=footer" width="100%"/>
