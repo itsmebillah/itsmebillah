@@ -36,8 +36,8 @@ Data Analyst and Automation Developer from Dhaka, Bangladesh. I turn messy opera
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=itsmebillah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmebillah&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=itsmebillah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=itsmebillah&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=itsmebillah&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
